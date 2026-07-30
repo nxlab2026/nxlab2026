@@ -1,16 +1,16 @@
 # NXLAB(엔엑스랩)
 
-**AI 도구 활용 웹서비스 개발대행**
+**NXLAB(엔엑스랩) | AI 바이브코딩 개발대행·검수, GEO·AI 검색 최적화**
 
-NXLAB(엔엑스랩)은 AI 개발 도구를 구현과 반복 작업에 활용하는 웹서비스 개발대행 업체입니다. 홈페이지·MVP·업무 자동화를 개발하고, 바이브코딩 결과물 검수·수정·배포와 GEO LLM 검색 최적화를 진행합니다.
+NXLAB(엔엑스랩)은 AI 바이브코딩 개발대행·검수와 GEO·AI 검색 최적화를 제공합니다. 신규 MVP·웹서비스 제작, 기존 AI 생성 코드 수정·배포와 검색·AI 노출 기반 개선을 진행합니다.
 
 ## 제공 서비스
 
 - [홈페이지·웹사이트 제작](https://bynxlab.kr/services/homepage)
 - [MVP 개발](https://bynxlab.kr/services/mvp)
 - [업무 자동화](https://bynxlab.kr/services/automation)
-- [바이브코딩 대행·검수](https://bynxlab.kr/services/vibe-coding)
-- [GEO LLM 검색 최적화](https://bynxlab.kr/services/geo)
+- [AI 바이브코딩 개발대행·검수](https://bynxlab.kr/services/vibe-coding)
+- [GEO·AI 검색 최적화](https://bynxlab.kr/services/geo)
 
 ## 공식 정보
 
